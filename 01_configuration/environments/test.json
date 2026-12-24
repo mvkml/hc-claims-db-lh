@@ -1,0 +1,14 @@
+{
+  "environment": "test",
+  "catalog": "healthcare_claims_test",
+  "schemas": {
+    "bronze": "bronze",
+    "silver": "silver",
+    "gold": "gold"
+  },
+  "storage": {
+    "account": "<test-storage-account>",
+    "landing_container": "landing",
+    "checkpoint_container": "checkpoints"
+  }
+}

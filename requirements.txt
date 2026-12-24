@@ -1,0 +1,9 @@
+# Local development and testing only.
+# Databricks compute already includes PySpark and Delta Lake: do not install this file there.
+# Spark 4.0 matches Databricks Runtime 17.3 LTS.
+pyspark>=4.0,<4.1
+delta-spark>=4.0,<4.1
+pytest>=8,<9
+
+# Clears notebook results before they reach Git.
+nbstripout>=0.8,<1

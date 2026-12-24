@@ -1,0 +1,2 @@
+# Clears notebook results on commit. Each clone must run once: nbstripout --install --attributes .gitattributes
+*.ipynb filter=nbstripout

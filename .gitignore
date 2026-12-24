@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Databricks and local Spark
+.databricks/
+spark-warehouse/
+metastore_db/

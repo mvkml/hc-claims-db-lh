@@ -1,0 +1,36 @@
+# Databricks Declarative Automation Bundle for the healthcare claims lakehouse.
+# Template only: replace the <...> workspace names before validating or deploying.
+
+bundle:
+  name: hc-claims-db-lh
+
+# Job and pipeline definitions are added to resources/ in later milestones.
+include:
+  - resources/*.yml
+
+variables:
+  environment:
+    description: Settings file to load from 01_configuration/environments (dev, test or prod).
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://<dev-workspace>.azuredatabricks.net
+    variables:
+      environment: dev
+
+  test:
+    workspace:
+      host: https://<test-workspace>.azuredatabricks.net
+    variables:
+      environment: test
+
+  # Milestone 17 adds the deployment identity (run_as) and root_path for prod.
+  prod:
+    mode: production
+    workspace:
+      host: https://<prod-workspace>.azuredatabricks.net
+    variables:
+      environment: prod
