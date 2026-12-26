@@ -1,0 +1,23 @@
+Resource Group: 
+rg-healthcare-claims-dev
+
+
+Data Bricks:
+dbw-healthcare-claims-dev
+
+
+Managed Resource Group	
+mrg-databricks-healthcare-dev
+
+
+
+Storage Account	
+sthealthcareclaimsdev
+
+
+Unity Catalog	
+healthcare_claims_dev
+
+
+Region	
+Central US
