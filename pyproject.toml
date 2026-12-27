@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "healthcare_claims"
+version = "1.0.0"
+description = "Healthcare Claims Processing Framework"
+requires-python = ">=3.10"
+
+dependencies = [
+    "PyYAML>=6.0"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

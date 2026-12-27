@@ -1,0 +1,34 @@
+{
+  "environment": "dev",
+  "catalog": "healthcare_claims_dev",
+  "schemas": {
+    "bronze": "bronze",
+    "silver": "silver",
+    "gold": "gold"
+  },
+  "azure": {
+    "subscription_id": "5aa2580e-1b01-43a1-be68-3eba325e2bf7", 
+    "resource_group": "rg-healthcare-claims-dev",
+    "region": "centralus",
+    "access_connector": "ac-databricks-healthcare-dev"
+  },
+  "storage": {
+    "account": "sthealthcareclaimsdev",
+    "landing_container": "landing",
+    "checkpoint_container": "checkpoints"
+  },
+  "storage_credentials": {
+    "ub04": {
+      "name": "sc_ub04_dev",
+      "managed_identity": "uami-databricks-ub04-dev"
+    }
+  },
+  "external_locations": {
+    "ub04": {
+      "name": "el_ub04_dev",
+      "container": "landing",
+      "directory": "ub04",
+      "credential": "sc_ub04_dev"
+    }
+  }
+}
