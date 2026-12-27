@@ -226,3 +226,5 @@ __marimo__/
 .databricks/
 spark-warehouse/
 metastore_db/
+
+!/src/dist/*.whl
